@@ -1,0 +1,33 @@
+<p align="center">
+  <a href="https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui">
+    <img src="https://cdn.beatapi.io/blog/midjourney-api-pricing/cover-1200x630.webp" alt="Midjourney ComfyUI Custom Nodes by BeatAPI" width="100%" />
+  </a>
+</p>
+
+# Midjourney ComfyUI Custom Nodes (V9 & V8.2) — by BeatAPI
+
+[![CI](https://github.com/BeatAPI/midjourney-comfyui/actions/workflows/ci.yml/badge.svg)](https://github.com/BeatAPI/midjourney-comfyui/actions/workflows/ci.yml)
+[![Powered by BeatAPI](https://img.shields.io/badge/Powered%20by-BeatAPI-1258ff?style=flat-square)](https://beatapi.io/midjourney-api)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+
+**[Midjourney API Docs](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [MCP Server](https://github.com/BeatAPI/midjourney-mcp) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [Prompt Gallery](https://github.com/BeatAPI/awesome-midjourney-v9-prompts)**
+
+ComfyUI custom nodes for calling **Midjourney V9 (`mj-v9`)** and **Midjourney V8.2 (`mj-v8.2`)** via BeatAPI's REST API — no Discord bots, cookies, or local GPU VRAM required.
+
+## Included Nodes
+
+- **`Midjourney Generate (BeatAPI V9/V8.2)`** — Generates 4-image batches (or single ~6K 4K renders on `mj-v9`, or 24-image Draft explorations on `mj-v8.2`) and outputs a ComfyUI `IMAGE` batch tensor, `image_urls_json`, `task_id`, and `follow_ups_json`.
+- **`Midjourney Follow-Up / Vary / Upscale (BeatAPI)`** — Runs `variation`, `upscale` ($0.02), `reroll`, `retexture`, `edit`, and `blend` directly from a previous `task_id` or ComfyUI `IMAGE` input.
+- **`Midjourney Describe Image (BeatAPI)`** — Uploads a ComfyUI `IMAGE` to `/v1/files` and returns 4 reverse-engineered Midjourney prompts ($0.02/call).
+
+## Installation
+
+```bash
+cd ComfyUI/custom_nodes
+git clone https://github.com/BeatAPI/midjourney-comfyui.git
+export BEATAPI_API_KEY="sk-your-beatapi-key"
+```
+
+Restart ComfyUI and search for **BeatAPI/Midjourney** in the node menu.
+
+[Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui)
