@@ -4,15 +4,17 @@
   </a>
 </p>
 
-# Midjourney ComfyUI Custom Nodes (V9 & V8.2) — by BeatAPI
+# Midjourney V9 & V8.2 API ComfyUI Custom Nodes — by BeatAPI
 
 [![CI](https://github.com/BeatAPI/midjourney-comfyui/actions/workflows/ci.yml/badge.svg)](https://github.com/BeatAPI/midjourney-comfyui/actions/workflows/ci.yml)
 [![Powered by BeatAPI](https://img.shields.io/badge/Powered%20by-BeatAPI-1258ff?style=flat-square)](https://beatapi.io/midjourney-api)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-**[Midjourney API Docs](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [MCP Server](https://github.com/BeatAPI/midjourney-mcp) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney) · [Prompt Gallery](https://github.com/BeatAPI/awesome-midjourney-v9-prompts)**
+**[Midjourney API Docs](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [V9 Prompt Gallery (Web)](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [SDK & Starter Kit](https://github.com/BeatAPI/midjourney-api) · [MCP Server](https://github.com/BeatAPI/midjourney-mcp) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-midjourney)**
 
-ComfyUI custom nodes for calling **Midjourney V9 (`mj-v9`)** and **Midjourney V8.2 (`mj-v8.2`)** via BeatAPI's REST API — no Discord bots, cookies, or local GPU VRAM required.
+**Midjourney V9 API** & **Midjourney V8.2 API** ComfyUI custom nodes for calling **`mj-v9`** and **`mj-v8.2`** via BeatAPI's REST API — no Discord bots, cookies, or local GPU VRAM required.
+
+- **107 Verified Midjourney V9 Prompts & Outputs:** Browse live examples at [beatapi.io/midjourney-v9-prompts](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) or inspect the open GitHub catalog at [BeatAPI/awesome-midjourney-v9-prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts).
 
 ## Included Nodes
 
@@ -30,4 +32,4 @@ export BEATAPI_API_KEY="sk-your-beatapi-key"
 
 Restart ComfyUI and search for **BeatAPI/Midjourney** in the node menu.
 
-[Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui)
+[Model Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [GitHub Gallery (107 V9 Cases)](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) · [Get API Key](https://beatapi.io/dashboard/apikeys?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui) · [Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=midjourney-comfyui)
